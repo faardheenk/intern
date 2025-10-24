@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.7",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "todo-app",
+    "libraryId": "57a0ef1a-1fd6-40a1-9222-5db2980a8d71",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "TodoApp",
+    "solutionShortDescription": "TodoApp description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
